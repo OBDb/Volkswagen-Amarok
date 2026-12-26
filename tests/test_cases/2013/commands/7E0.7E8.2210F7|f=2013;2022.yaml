@@ -1,0 +1,9 @@
+# Synthetic decoder checks for the 2013 2.0 diesel or 2022 V6.
+command_id: 7E0.7E8.2210F7|f=2013;2022
+test_cases:
+- expected_values:
+    AMAROK_SG_EG1: -273.0
+  response: '7E8056210F70000'
+- expected_values:
+    AMAROK_SG_EG1: 100.0
+  response: '7E8056210F70E92'
