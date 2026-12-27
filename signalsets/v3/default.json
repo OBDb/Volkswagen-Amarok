@@ -88,25 +88,25 @@
   "signals": [
     {"id": "AMAROK_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10F7"}, "freq": 30, "filter": { "years": [2013, 2022] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10F7"}, "freq": 5, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_SG_EG1", "path": "Engine", "fmt": { "len": 16, "max": 6280.5, "min": -273, "div": 10, "add": -273, "unit": "scalar" }, "name": "Exhaust temperature index 1", "description": "Experimental for the 2013 2.0 diesel or 2022 V6."}
+    {"id": "AMAROK_EGT_1", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Exhaust gas temperature 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "304E"}, "freq": 30, "filter": { "years": [2013, 2018, 2022] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "304E"}, "freq": 30, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_SG_SOOT", "path": "Emissions", "fmt": { "len": 16, "max": 409.59375, "div": 160, "unit": "scalar" }, "name": "Filter soot mass (g)", "description": "Experimental for the 2013 2.0 diesel, 2018 3.0 V6 or 2022 V6."}
+    {"id": "AMAROK_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.59375, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 30, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 5, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_SG_EOT", "path": "Engine", "fmt": { "len": 16, "max": 6280.5, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Engine oil temperature", "description": "Experimental for the 2013 2.0 diesel."}
+    {"id": "AMAROK_ECM_EOT", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A51"}, "freq": 30, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3A51"}, "freq": 5, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_SG_TURBO_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.5, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Turbocharger outlet temperature", "description": "Experimental for the 2013 2.0 diesel."}
+    {"id": "AMAROK_TURBO_OUT_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Turbocharger outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A06A"}, "freq": 5, "filter": { "years": [2013] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "A06A"}, "freq": 0.25, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_SG_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 253, "min": -2, "add": -2, "unit": "scalar" }, "name": "Gear display code", "description": "Experimental for the 2013 2.0 diesel."}
+    {"id": "AMAROK_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 253, "min": -2, "add": -2, "unit": "scalar" }, "name": "Gear code, engine computer"}
   ]},
 { "hdr": "7E1", "cmd": {"22": "0302"}, "freq": 900, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022, 2023, 2024], "from": 2026 },
   "signals": [
@@ -140,9 +140,9 @@
   "signals": [
     {"id": "AMAROK_TIRE_RR_SPD", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 30, "filter": { "years": [2013, 2018] },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "A008"}, "freq": 5, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_SG_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "description": "Experimental for the 2013 2.0 diesel or 2018 automatic."}
+    {"id": "AMAROK_ATF_T", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]}
 ]
 }

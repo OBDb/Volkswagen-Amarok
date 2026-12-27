@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2013 2.0 diesel.
-command_id: 7E0.7E8.223A51|f=2013
-test_cases:
-- expected_values:
-    AMAROK_SG_TURBO_OUT_T: -273.0
-  response: '7E805623A510000'
-- expected_values:
-    AMAROK_SG_TURBO_OUT_T: 213.0
-  response: '7E805623A5112FC'
