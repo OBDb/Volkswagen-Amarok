@@ -94,7 +94,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "304E"}, "freq": 30, "filter": { "from": 2010, "to": 2022 },
   "signals": [
-    {"id": "AMAROK_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.59375, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
+    {"id": "AMAROK_DPF_SOOT_MASS", "path": "Emissions", "fmt": { "len": 16, "max": 409.5938, "div": 160, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DB"}, "freq": 5, "filter": { "from": 2010, "to": 2022 },
   "signals": [
